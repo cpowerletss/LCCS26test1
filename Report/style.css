@@ -1,0 +1,31 @@
+/* Basic starter styles. Change as you like. */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+nav a {
+  margin-right: 1rem;
+}
+
+.guide {
+  color: #666;
+  font-style: italic;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #999;
+  padding: 0.4rem 0.8rem;
+  text-align: left;
+}
+
+img, video {
+  max-width: 100%;
+}
