@@ -8,7 +8,7 @@ Project title:
 Tick a box by changing `[ ]` to `[x]`.
 
 **Basic**
-- [ ] BR1: Problem identified, dataset created/cleaned and stored (anonymised, enough records)
+- [X] BR1: Problem identified, dataset created/cleaned and stored (anonymised, enough records)
 - [ ] BR2: Two Python visualisations (titles, axis labels, legends)
 - [ ] BR3: Website built and showing the visualisations
 
